@@ -10,5 +10,6 @@ Current policies:
 
 - [Cookie Note](https://abinashspace.github.io/privacy-policies/cookie-note/)
 - [Logobook](https://abinashspace.github.io/privacy-policies/logobook/)
+- [Dishcover](https://abinashspace.github.io/privacy-policies/dishcover/)
 
 To add a policy for a new app, add a folder with an `index.html` and link it from the root `index.html`.
