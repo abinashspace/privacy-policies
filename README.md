@@ -12,5 +12,6 @@ Current policies:
 - [Logobook](https://abinashspace.github.io/privacy-policies/logobook/)
 - [Dishcover](https://abinashspace.github.io/privacy-policies/dishcover/)
 - [Drag The Ball](https://abinashspace.github.io/privacy-policies/drag-the-ball/)
+- [how 2 edit](https://abinashspace.github.io/privacy-policies/how-2-edit/)
 
 To add a policy for a new app, add a folder with an `index.html` and link it from the root `index.html`.
