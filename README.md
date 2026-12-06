@@ -14,5 +14,6 @@ Current policies:
 - [Drag The Ball](https://abinashspace.github.io/privacy-policies/drag-the-ball/)
 - [how 2 edit](https://abinashspace.github.io/privacy-policies/how-2-edit/)
 - [Podcast by Octa](https://abinashspace.github.io/privacy-policies/podcast-by-octa/)
+- [Puzzle 60](https://abinashspace.github.io/privacy-policies/puzzle-60/)
 
 To add a policy for a new app, add a folder with an `index.html` and link it from the root `index.html`.
