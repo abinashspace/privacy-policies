@@ -13,6 +13,7 @@ Current policies:
 - [Dishcover](https://abinashspace.github.io/privacy-policies/dishcover/)
 - [Drag The Ball](https://abinashspace.github.io/privacy-policies/drag-the-ball/)
 - [how 2 edit](https://abinashspace.github.io/privacy-policies/how-2-edit/)
+- [Pen Fight Classroom](https://abinashspace.github.io/privacy-policies/pen-fight-classroom/)
 - [Podcast by Octa](https://abinashspace.github.io/privacy-policies/podcast-by-octa/)
 - [Puzzle 60](https://abinashspace.github.io/privacy-policies/puzzle-60/)
 
