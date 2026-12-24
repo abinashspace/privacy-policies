@@ -10,6 +10,7 @@ Current policies:
 
 - [Cookie Note](https://abinashspace.github.io/privacy-policies/cookie-note/)
 - [Logobook](https://abinashspace.github.io/privacy-policies/logobook/)
+- [Dewpoint](https://abinashspace.github.io/privacy-policies/dewpoint/)
 - [Dishcover](https://abinashspace.github.io/privacy-policies/dishcover/)
 - [Drag The Ball](https://abinashspace.github.io/privacy-policies/drag-the-ball/)
 - [Break Time: Mini Games](https://abinashspace.github.io/privacy-policies/free-time-games/)
