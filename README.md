@@ -19,6 +19,7 @@ Current policies:
 - [Podcast by Octa](https://abinashspace.github.io/privacy-policies/podcast-by-octa/)
 - [Puzzle 60](https://abinashspace.github.io/privacy-policies/puzzle-60/)
 - [Skillgram](https://abinashspace.github.io/privacy-policies/skillgram/)
+- [Sketch to Thumbnail](https://abinashspace.github.io/privacy-policies/sketch-to-thumbnail/)
 - [Tennis Mobile](https://abinashspace.github.io/privacy-policies/tennis-mobile/)
 
 To add a policy for a new app, add a folder with an `index.html` and link it from the root `index.html`.
